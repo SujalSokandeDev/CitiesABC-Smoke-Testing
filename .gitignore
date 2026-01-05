@@ -1,0 +1,56 @@
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# pytest cache
+.pytest_cache/
+.cache/
+
+# Environment files (contains local settings)
+.env
+
+# IDE and editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Test reports and outputs
+reports/allure-results/
+reports/screenshots/
+reports/pdf_runs/
+test_output.log
+test_results.txt
+*.log
+
+# Distribution and packaging
+dist/
+build/
+*.egg-info/
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Coverage reports
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+
+# mypy
+.mypy_cache/
+
+# Temporary files
+*.tmp
+*.temp
